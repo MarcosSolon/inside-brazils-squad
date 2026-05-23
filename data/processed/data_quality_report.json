@@ -1,0 +1,90 @@
+{
+  "row_count": 26,
+  "column_count_raw": 13,
+  "column_count_processed": 30,
+  "required_columns": [
+    "player",
+    "position",
+    "age",
+    "club",
+    "league",
+    "country",
+    "market_value_eur",
+    "caps",
+    "goals",
+    "minutes_played",
+    "height",
+    "preferred_foot",
+    "google_trends_score"
+  ],
+  "numeric_validation": {
+    "age": {
+      "missing_count": 0,
+      "invalid_count": 0,
+      "range_issue_count": 0
+    },
+    "market_value_eur": {
+      "missing_count": 1,
+      "invalid_count": 0,
+      "range_issue_count": 0
+    },
+    "caps": {
+      "missing_count": 0,
+      "invalid_count": 0,
+      "range_issue_count": 0
+    },
+    "goals": {
+      "missing_count": 0,
+      "invalid_count": 0,
+      "range_issue_count": 0
+    },
+    "minutes_played": {
+      "missing_count": 1,
+      "invalid_count": 0,
+      "range_issue_count": 0
+    },
+    "height": {
+      "missing_count": 0,
+      "invalid_count": 0,
+      "range_issue_count": 0
+    },
+    "google_trends_score": {
+      "missing_count": 1,
+      "invalid_count": 0,
+      "range_issue_count": 0
+    }
+  },
+  "duplicate_players": [],
+  "categorical_levels": {
+    "position_group": [
+      "Defender",
+      "Forward",
+      "Goalkeeper",
+      "Midfielder"
+    ],
+    "country": [
+      "Brazil",
+      "England",
+      "France",
+      "Italy",
+      "Russia",
+      "Saudi Arabia",
+      "Spain",
+      "Turkey"
+    ],
+    "league": [
+      "LaLiga",
+      "Ligue 1",
+      "Premier League",
+      "Russian Premier League",
+      "Saudi Pro League",
+      "Serie A",
+      "Super Lig"
+    ],
+    "preferred_foot": [
+      "Left",
+      "Right"
+    ]
+  },
+  "real_data_note": "Roster names and clubs are based on the May 18, 2026 call-up sample. Enrichment fields should be replaced with verified production sources before publishing final analysis."
+}

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Inside Brazil's Squad is a premium descriptive analytics dashboard about Brazil's latest national team call-up."
+    />
+    <title>Inside Brazil's Squad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <main class="dashboard-shell">
+      <section class="hero-section has-hero-image" aria-labelledby="heroTitle">
+        <div class="hero-image-layer" aria-hidden="true"></div>
+        <div class="hero-character-layer" aria-hidden="true"></div>
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+        <nav class="topline" aria-label="Dashboard context">
+          <span data-i18n="nav.brand">Inside Brazil's Squad</span>
+          <span data-i18n="nav.mode">Interactive Analytical Storytelling</span>
+          <span data-i18n="nav.context">Latest Call-Up</span>
+          <div class="language-toggle" aria-label="Language selector">
+            <button type="button" data-language="en" class="is-active">EN</button>
+            <button type="button" data-language="pt">PT-BR</button>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <header class="hero-copy reveal">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Brazil National Team Analysis</p>
+            <h1 id="heroTitle" data-i18n="hero.title">Inside Brazil’s New Era</h1>
+            <p class="hero-subheadline" data-i18n="hero.subtitle">
+              A statistical storytelling dashboard examining how age, experience,
+              league concentration, and market value shape Brazil's latest squad profile.
+            </p>
+            <div class="author-signature" aria-label="Project author">
+              <span data-i18n="hero.byline">By Marcos Solon</span>
+              <span data-i18n="hero.authorRole">Data Analytics &amp; Sports Storytelling</span>
+            </div>
+            <div class="hero-actions" aria-label="Primary analytical anchors">
+              <a href="#kpis" data-scroll-target="kpis" data-i18n="hero.navPulse">Squad Pulse</a>
+              <a href="#charts" data-scroll-target="charts" data-i18n="hero.navDistribution">Distribution Read</a>
+              <a href="#insights" data-scroll-target="insights" data-i18n="hero.navExecutive">Executive View</a>
+            </div>
+          </header>
+
+          <aside class="hero-brief reveal" aria-label="Opening analytical brief">
+            <span class="brief-label" data-i18n="hero.openingRead">Opening Read</span>
+            <p id="heroInsight">
+              Loading the analytical layer from the processed descriptive statistics.
+            </p>
+            <div class="brief-stat-grid">
+              <div>
+                <span data-i18n="hero.players">Players</span>
+                <strong id="heroPlayers">--</strong>
+              </div>
+              <div>
+                <span data-i18n="hero.leagues">Leagues</span>
+                <strong id="heroLeagues">--</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="kpi-section reveal" id="kpis" aria-labelledby="kpiTitle">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="kpis.eyebrow">KPI Overview</p>
+          <h2 id="kpiTitle" data-i18n="kpis.title">The squad profile starts with central tendency and concentration.</h2>
+        </div>
+        <div class="kpi-grid" id="kpiGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="chart-section reveal" id="charts" aria-labelledby="chartTitle">
+        <div class="section-heading compact">
+          <p class="eyebrow" data-i18n="charts.eyebrow">Initial Analytical Charts</p>
+          <h2 id="chartTitle" data-i18n="charts.title">The first two distributions frame the story.</h2>
+          <button class="reset-view-button" id="resetViewButton" type="button" disabled data-i18n="charts.reset">
+            Reset View
+          </button>
+        </div>
+
+        <div class="story-grid">
+          <article class="chart-card primary-chart">
+            <div class="chart-card-header">
+              <div>
+                <span class="chart-kicker" data-i18n="charts.ageKicker">Age Distribution</span>
+                <h3 data-i18n="charts.ageTitle">The squad is not uniformly young.</h3>
+              </div>
+              <p id="ageChartAnnotation">Mean and median markers loading.</p>
+            </div>
+            <div id="ageDistributionChart" class="chart-frame" role="img" aria-label="Age distribution histogram"></div>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-card-header">
+              <div>
+                <span class="chart-kicker" data-i18n="charts.leagueKicker">League Distribution</span>
+                <h3 data-i18n="charts.leagueTitle">League concentration defines the roster's global footprint.</h3>
+              </div>
+              <p id="leagueChartAnnotation">League distribution loading.</p>
+            </div>
+            <div id="leagueDistributionChart" class="chart-frame" role="img" aria-label="League distribution bar chart"></div>
+            <div class="league-detail-panel" id="leagueDetailPanel" aria-live="polite">
+              <span data-i18n="league.focus">League Focus</span>
+              <p data-i18n="league.prompt">Select a league bar to inspect its players and squad averages.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="era-section reveal" id="era" aria-labelledby="eraTitle">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="era.eyebrow">Era Comparison</p>
+          <h2 id="eraTitle" data-i18n="era.title">From Tite to Ancelotti, the story becomes structural.</h2>
+        </div>
+        <div class="era-layout">
+          <aside class="era-narrative" aria-label="Comparative executive analysis">
+            <span data-i18n="era.lens">New Era Lens</span>
+            <p id="eraNarrative">
+              Loading comparative transition analysis.
+            </p>
+            <div class="era-insight-stack" id="eraInsightStack"></div>
+          </aside>
+          <div class="era-chart-grid">
+            <article class="mini-chart-card">
+              <span data-i18n="era.ageKicker">Age Evolution</span>
+              <h3 data-i18n="era.ageTitle">Average age across squad snapshots</h3>
+              <div id="ageEvolutionChart" class="mini-chart-frame"></div>
+            </article>
+            <article class="mini-chart-card">
+              <span data-i18n="era.leagueKicker">League Concentration</span>
+              <h3 data-i18n="era.leagueTitle">Top-two league share over time</h3>
+              <div id="leagueConcentrationChart" class="mini-chart-frame"></div>
+            </article>
+            <article class="mini-chart-card">
+              <span data-i18n="era.experienceKicker">Experience Evolution</span>
+              <h3 data-i18n="era.experienceTitle">Average caps by era</h3>
+              <div id="experienceEvolutionChart" class="mini-chart-frame"></div>
+            </article>
+            <article class="mini-chart-card">
+              <span data-i18n="era.marketKicker">Market Value Evolution</span>
+              <h3 data-i18n="era.marketTitle">Total squad value trend</h3>
+              <div id="marketValueEvolutionChart" class="mini-chart-frame"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="insights-section reveal" id="insights" aria-labelledby="insightsTitle">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="insights.eyebrow">Executive Insights</p>
+          <h2 id="insightsTitle" data-i18n="insights.title">Narrative observations, grounded in descriptive statistics.</h2>
+        </div>
+        <div class="insight-panel">
+          <div class="insight-lede">
+            <span data-i18n="insights.brief">Analytical Brief</span>
+            <p id="executiveSummary">
+              Loading executive summary from the insight layer.
+            </p>
+          </div>
+          <div class="insight-grid" id="executiveInsights"></div>
+        </div>
+      </section>
+
+      <section class="conclusion-section reveal" id="conclusion" aria-labelledby="conclusionTitle">
+        <div class="conclusion-image-layer" aria-hidden="true"></div>
+        <div class="conclusion-character-layer" aria-hidden="true"></div>
+        <div class="conclusion-panel">
+          <p class="eyebrow" data-i18n="conclusion.eyebrow">Final Interpretation</p>
+          <h2 id="conclusionTitle" data-i18n="conclusion.title">Brazil changed less in age than in architecture.</h2>
+          <p data-i18n="conclusion.body">
+            The latest call-up does not read like a clean break from the past. It reads like a roster being rebalanced.
+          </p>
+          <strong data-i18n="conclusion.closing">
+            That makes this a stronger football intelligence story than a simple generation story.
+          </strong>
+        </div>
+      </section>
+
+      <footer class="project-footer reveal" aria-label="Project signature">
+        <div class="footer-signature">
+          <span data-i18n="footer.author">Marcos Solon</span>
+          <p data-i18n="footer.role">Data analytics and frontend storytelling</p>
+        </div>
+        <div class="footer-notes">
+          <p class="footer-built" data-i18n="footer.built">
+            Built with Python, Plotly, TailwindCSS and editorial data storytelling.
+          </p>
+          <p class="footer-credit" data-i18n="footer.photoCredits">
+            Foreground editorial cutouts prepared from user-provided reference imagery.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/marcos-solon-b6027a266/?locale=pt" target="_blank" rel="noreferrer" data-i18n="footer.linkedin">LinkedIn</a>
+          <a href="https://github.com/marcossolon" target="_blank" rel="noreferrer" data-i18n="footer.github">GitHub</a>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./scripts/data-loader.js"></script>
+    <script src="./scripts/charts.js"></script>
+  </body>
+</html>

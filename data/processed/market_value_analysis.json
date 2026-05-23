@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "section": "market_value_analysis",
+    "dataset": "data/processed/player_master.csv",
+    "row_count": 26,
+    "generated_at_utc": "2026-05-25T21:16:23.366794+00:00",
+    "analysis_type": "descriptive_statistics",
+    "sample_data_notice": "Current enrichment fields are realistic placeholders until verified sources are added.",
+    "observed_market_values": 25,
+    "missing_market_values": 1
+  },
+  "summary": {
+    "count": 25,
+    "missing_count": 1,
+    "mean": 37972000.0,
+    "median": 25000000.0,
+    "mode": [
+      12000000.0,
+      25000000.0
+    ],
+    "mode_count": 3,
+    "q1": 12000000.0,
+    "q3": 60000000.0,
+    "p5": 3200000.0,
+    "p10": 6400000.0,
+    "p90": 78000000.0,
+    "p95": 84000000.0,
+    "iqr": 48000000.0,
+    "std": 34585443.9517,
+    "variance": 1196152933333333.2,
+    "min": 1800000.0,
+    "max": 150000000.0,
+    "range": 148200000.0,
+    "coefficient_of_variation": 0.9108,
+    "skewness": 1.5983,
+    "skewness_label": "strong_right_skew",
+    "lower_fence": -60000000.0,
+    "upper_fence": 132000000.0,
+    "outlier_count": 1
+  },
+  "display": {
+    "mean": "EUR 38.0M",
+    "median": "EUR 25.0M",
+    "q1": "EUR 12.0M",
+    "q3": "EUR 60.0M",
+    "p10": "EUR 6.4M",
+    "p90": "EUR 78.0M",
+    "std": "EUR 34.6M",
+    "range": "EUR 148.2M",
+    "iqr": "EUR 48.0M",
+    "coefficient_of_variation": "0.91",
+    "min": "EUR 1.8M",
+    "max": "EUR 150.0M",
+    "mode": "EUR 12.0M, EUR 25.0M"
+  },
+  "histogram_bins_eur_millions": [
+    {
+      "bin_start": 0.0,
+      "bin_end": 10.0,
+      "count": 4
+    },
+    {
+      "bin_start": 10.0,
+      "bin_end": 25.0,
+      "count": 6
+    },
+    {
+      "bin_start": 25.0,
+      "bin_end": 50.0,
+      "count": 7
+    },
+    {
+      "bin_start": 50.0,
+      "bin_end": 75.0,
+      "count": 4
+    },
+    {
+      "bin_start": 75.0,
+      "bin_end": 100.0,
+      "count": 3
+    },
+    {
+      "bin_start": 100.0,
+      "bin_end": 125.0,
+      "count": 0
+    },
+    {
+      "bin_start": 125.0,
+      "bin_end": 150.0,
+      "count": 1
+    }
+  ],
+  "concentration": {
+    "top_1": {
+      "top_n": 1,
+      "value": 150000000.0,
+      "share_pct": 15.8
+    },
+    "top_3": {
+      "top_n": 3,
+      "value": 315000000.0,
+      "share_pct": 33.18
+    },
+    "top_5": {
+      "top_n": 5,
+      "value": 460000000.0,
+      "share_pct": 48.46
+    }
+  },
+  "top_players": [
+    {
+      "player": "Vini Jr.",
+      "position_group": "Forward",
+      "club": "Real Madrid",
+      "league": "LaLiga",
+      "country": "Spain",
+      "market_value_eur": 150000000.0
+    },
+    {
+      "player": "Bruno Guimaraes",
+      "position_group": "Midfielder",
+      "club": "Newcastle",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 85000000.0
+    },
+    {
+      "player": "Raphinha",
+      "position_group": "Forward",
+      "club": "Barcelona",
+      "league": "LaLiga",
+      "country": "Spain",
+      "market_value_eur": 80000000.0
+    },
+    {
+      "player": "Gabriel Magalhaes",
+      "position_group": "Defender",
+      "club": "Arsenal",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 75000000.0
+    },
+    {
+      "player": "Gabriel Martinelli",
+      "position_group": "Forward",
+      "club": "Arsenal",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 70000000.0
+    },
+    {
+      "player": "Matheus Cunha",
+      "position_group": "Forward",
+      "club": "Manchester United",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 65000000.0
+    },
+    {
+      "player": "Endrick",
+      "position_group": "Forward",
+      "club": "Lyon",
+      "league": "Ligue 1",
+      "country": "France",
+      "market_value_eur": 60000000.0
+    },
+    {
+      "player": "Bremer",
+      "position_group": "Defender",
+      "club": "Juventus",
+      "league": "Serie A",
+      "country": "Italy",
+      "market_value_eur": 50000000.0
+    },
+    {
+      "player": "Lucas Paqueta",
+      "position_group": "Midfielder",
+      "club": "Flamengo",
+      "league": "Serie A",
+      "country": "Brazil",
+      "market_value_eur": 35000000.0
+    },
+    {
+      "player": "Marquinhos",
+      "position_group": "Defender",
+      "club": "PSG",
+      "league": "Ligue 1",
+      "country": "France",
+      "market_value_eur": 35000000.0
+    }
+  ],
+  "market_value_outliers": [
+    {
+      "player": "Vini Jr.",
+      "position_group": "Forward",
+      "position": "Left Winger",
+      "club": "Real Madrid",
+      "league": "LaLiga",
+      "country": "Spain",
+      "metric": "market_value_eur",
+      "value": 150000000.0,
+      "lower_fence": -60000000.0,
+      "upper_fence": 132000000.0,
+      "direction": "high"
+    }
+  ],
+  "interpretation": {
+    "headline": "Market value is concentrated in the upper tail.",
+    "answer": "The mean exceeds the median and the distribution is right-skewed, so top-player share is essential context for market-value storytelling."
+  }
+}

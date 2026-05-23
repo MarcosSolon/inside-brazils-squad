@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "section": "league_distribution",
+    "dataset": "data/processed/player_master.csv",
+    "row_count": 26,
+    "generated_at_utc": "2026-05-25T21:16:23.346788+00:00",
+    "analysis_type": "descriptive_statistics",
+    "sample_data_notice": "Current enrichment fields are realistic placeholders until verified sources are added.",
+    "league_count": 8,
+    "raw_league_name_count": 7,
+    "country_count": 8
+  },
+  "distribution": [
+    {
+      "league": "Premier League (England)",
+      "players": 8,
+      "share_pct": 30.77,
+      "cumulative_share_pct": 30.77,
+      "rank": 1
+    },
+    {
+      "league": "Serie A (Brazil)",
+      "players": 7,
+      "share_pct": 26.92,
+      "cumulative_share_pct": 57.69,
+      "rank": 2
+    },
+    {
+      "league": "LaLiga (Spain)",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 65.38,
+      "rank": 3
+    },
+    {
+      "league": "Ligue 1 (France)",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 73.08,
+      "rank": 4
+    },
+    {
+      "league": "Russian Premier League (Russia)",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 80.77,
+      "rank": 5
+    },
+    {
+      "league": "Saudi Pro League (Saudi Arabia)",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 88.46,
+      "rank": 6
+    },
+    {
+      "league": "Serie A (Italy)",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 96.15,
+      "rank": 7
+    },
+    {
+      "league": "Super Lig (Turkey)",
+      "players": 1,
+      "share_pct": 3.85,
+      "cumulative_share_pct": 100.0,
+      "rank": 8
+    }
+  ],
+  "country_distribution": [
+    {
+      "country": "England",
+      "players": 8,
+      "share_pct": 30.77,
+      "cumulative_share_pct": 30.77,
+      "rank": 1
+    },
+    {
+      "country": "Brazil",
+      "players": 7,
+      "share_pct": 26.92,
+      "cumulative_share_pct": 57.69,
+      "rank": 2
+    },
+    {
+      "country": "France",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 65.38,
+      "rank": 3
+    },
+    {
+      "country": "Italy",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 73.08,
+      "rank": 4
+    },
+    {
+      "country": "Russia",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 80.77,
+      "rank": 5
+    },
+    {
+      "country": "Saudi Arabia",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 88.46,
+      "rank": 6
+    },
+    {
+      "country": "Spain",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 96.15,
+      "rank": 7
+    },
+    {
+      "country": "Turkey",
+      "players": 1,
+      "share_pct": 3.85,
+      "cumulative_share_pct": 100.0,
+      "rank": 8
+    }
+  ],
+  "concentration": {
+    "top_1": {
+      "top_n": 1,
+      "players": 8,
+      "share_pct": 30.77
+    },
+    "top_2": {
+      "top_n": 2,
+      "players": 15,
+      "share_pct": 57.69
+    },
+    "top_3": {
+      "top_n": 3,
+      "players": 17,
+      "share_pct": 65.38
+    }
+  },
+  "interpretation": {
+    "headline": "League representation is concentrated but still internationally spread.",
+    "analytical_use": "Use frequency and cumulative share to show whether the squad depends on a small number of league environments."
+  }
+}

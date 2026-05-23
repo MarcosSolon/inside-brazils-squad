@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "section": "squad_transition_analysis",
+    "analysis_type": "comparative_descriptive_statistics",
+    "row_count": 76,
+    "generated_at_utc": "2026-05-25T21:16:23.345082+00:00",
+    "sample_data_notice": "Roster identities use published squad lists; enrichment values are sample inputs until verified field-level sources are added."
+  },
+  "transition_frame": "Tite era to Ancelotti era",
+  "executive_comparative_insights": [
+    {
+      "theme": "Age Structure",
+      "headline": "The current squad is not structurally younger than 2022 by average age, but it carries a more visible youth tail.",
+      "evidence": [
+        "Average age shift vs 2022: +0.77 years.",
+        "Under-25 share shift vs 2022: +0.00 percentage points."
+      ],
+      "dashboard_use": "Frame the new-era story around distribution shape, not only the headline average."
+    },
+    {
+      "theme": "Experience Profile",
+      "headline": "International experience became more polarized.",
+      "evidence": [
+        "Average caps shift vs 2022: -8.77.",
+        "Caps coefficient-of-variation shift vs 2022: +0.13."
+      ],
+      "dashboard_use": "Use mean-median gaps and CV to explain why a few veterans still anchor the squad."
+    },
+    {
+      "theme": "League Geography",
+      "headline": "League concentration remains high, but the center of gravity changed.",
+      "evidence": [
+        "Top-two league share shift vs 2022: -7.69 percentage points.",
+        "European club share shift vs 2023: -9.62 percentage points."
+      ],
+      "dashboard_use": "Show top-league concentration beside Europe/Brazil share to avoid a one-league story."
+    },
+    {
+      "theme": "Market Value",
+      "headline": "Market value remains concentrated in the upper tail.",
+      "evidence": [
+        "Total market value shift vs 2022: EUR -203.7M.",
+        "Median and total value should be shown together because the top tail drives the total."
+      ],
+      "dashboard_use": "Use total value as scale and median value as distribution context."
+    }
+  ],
+  "continuity": {
+    "current_vs_2022": {
+      "left_squad_id": "bra_2022_wc",
+      "right_squad_id": "bra_2026_ancelotti",
+      "retained_players": [
+        "alex-sandro",
+        "alisson",
+        "bremer",
+        "bruno-guimaraes",
+        "casemiro",
+        "danilo",
+        "ederson",
+        "fabinho",
+        "gabriel-martinelli",
+        "lucas-paqueta",
+        "marquinhos",
+        "neymar",
+        "raphinha",
+        "vini-jr",
+        "weverton"
+      ],
+      "retained_count": 15,
+      "right_squad_retention_share_pct": 57.69
+    },
+    "current_vs_2023": {
+      "left_squad_id": "bra_2023_diniz",
+      "right_squad_id": "bra_2026_ancelotti",
+      "retained_players": [
+        "alisson",
+        "bremer",
+        "bruno-guimaraes",
+        "ederson",
+        "endrick",
+        "gabriel-magalhaes",
+        "gabriel-martinelli",
+        "marquinhos",
+        "raphinha",
+        "vini-jr"
+      ],
+      "retained_count": 10,
+      "right_squad_retention_share_pct": 38.46
+    }
+  },
+  "narrative_positioning": [
+    "The new-era story is structural: age distribution, league geography, and experience spread.",
+    "The dashboard should avoid claiming simple youth replacement; the data points to mixed renewal.",
+    "Experience polarization is the clearest comparative signal."
+  ]
+}

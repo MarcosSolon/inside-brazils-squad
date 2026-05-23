@@ -1,0 +1,1799 @@
+{
+  "metadata": {
+    "dataset": "brazil_latest_callup",
+    "generated_at_utc": "2026-05-25T21:16:23.354604+00:00",
+    "row_count": 26,
+    "source_note": "Sample analytical dataset. Replace placeholder enrichment values with verified real-data sources before publishing final analysis."
+  },
+  "metrics": [
+    {
+      "label": "Players",
+      "value": "26",
+      "note": "Total players in the call-up."
+    },
+    {
+      "label": "Median Age",
+      "value": "28.5",
+      "note": "Center point of the age distribution."
+    },
+    {
+      "label": "Club Countries",
+      "value": "8",
+      "note": "Distinct countries represented by player clubs."
+    },
+    {
+      "label": "Caps IQR",
+      "value": "31.5",
+      "note": "Middle-half spread in senior Brazil appearances."
+    }
+  ],
+  "distributions": {
+    "age": {
+      "summary": {
+        "count": 26,
+        "missing_count": 0,
+        "mean": 28.6538,
+        "median": 28.5,
+        "mode": [
+          32.0
+        ],
+        "mode_count": 4,
+        "q1": 25.0,
+        "q3": 32.0,
+        "p5": 19.75,
+        "p10": 23.0,
+        "p90": 34.0,
+        "p95": 34.75,
+        "iqr": 7.0,
+        "std": 4.8985,
+        "variance": 23.9954,
+        "min": 19.0,
+        "max": 38.0,
+        "range": 19.0,
+        "coefficient_of_variation": 0.171,
+        "skewness": -0.2533,
+        "skewness_label": "approximately_symmetric",
+        "lower_fence": 14.5,
+        "upper_fence": 42.5,
+        "outlier_count": 0
+      },
+      "values": [
+        33,
+        32,
+        38,
+        35,
+        29,
+        34,
+        32,
+        28,
+        27,
+        30,
+        32,
+        22,
+        28,
+        34,
+        25,
+        32,
+        28,
+        19,
+        24,
+        24,
+        25,
+        27,
+        34,
+        29,
+        19,
+        25
+      ]
+    },
+    "market_value_eur": {
+      "summary": {
+        "count": 25,
+        "missing_count": 0,
+        "mean": 37972000.0,
+        "median": 25000000.0,
+        "mode": [
+          12000000.0,
+          25000000.0
+        ],
+        "mode_count": 3,
+        "q1": 12000000.0,
+        "q3": 60000000.0,
+        "p5": 3200000.0,
+        "p10": 6400000.0,
+        "p90": 78000000.0,
+        "p95": 84000000.0,
+        "iqr": 48000000.0,
+        "std": 34585443.9517,
+        "variance": 1196152933333333.2,
+        "min": 1800000.0,
+        "max": 150000000.0,
+        "range": 148200000.0,
+        "coefficient_of_variation": 0.9108,
+        "skewness": 1.5983,
+        "skewness_label": "strong_right_skew",
+        "lower_fence": -60000000.0,
+        "upper_fence": 132000000.0,
+        "outlier_count": 1
+      },
+      "values": [
+        25000000,
+        18000000,
+        2500000,
+        50000000,
+        1800000,
+        6000000,
+        75000000,
+        22000000,
+        7000000,
+        35000000,
+        25000000,
+        85000000,
+        12000000,
+        12000000,
+        14000000,
+        35000000,
+        60000000,
+        70000000,
+        30000000,
+        32000000,
+        65000000,
+        12000000,
+        80000000,
+        25000000,
+        150000000
+      ]
+    },
+    "caps": {
+      "summary": {
+        "count": 26,
+        "missing_count": 0,
+        "mean": 30.9231,
+        "median": 17.0,
+        "mode": [
+          2.0,
+          3.0,
+          16.0
+        ],
+        "mode_count": 2,
+        "q1": 8.25,
+        "q3": 39.75,
+        "p5": 2.0,
+        "p10": 2.5,
+        "p90": 76.0,
+        "p95": 86.0,
+        "iqr": 31.5,
+        "std": 32.1931,
+        "variance": 1036.3938,
+        "min": 1.0,
+        "max": 128.0,
+        "range": 127.0,
+        "coefficient_of_variation": 1.0411,
+        "skewness": 1.4848,
+        "skewness_label": "strong_right_skew",
+        "lower_fence": -39.0,
+        "upper_fence": 87.0,
+        "outlier_count": 2
+      },
+      "values": [
+        72,
+        31,
+        12,
+        40,
+        8,
+        65,
+        3,
+        16,
+        11,
+        2,
+        88,
+        4,
+        33,
+        80,
+        3,
+        29,
+        47,
+        13,
+        18,
+        2,
+        9,
+        16,
+        128,
+        34,
+        1,
+        39
+      ]
+    },
+    "goals": {
+      "summary": {
+        "count": 26,
+        "missing_count": 0,
+        "mean": 5.1923,
+        "median": 1.0,
+        "mode": [
+          0.0
+        ],
+        "mode_count": 11,
+        "q1": 0.0,
+        "q3": 2.75,
+        "p5": 0.0,
+        "p10": 0.0,
+        "p90": 9.0,
+        "p95": 11.0,
+        "iqr": 2.75,
+        "std": 15.4065,
+        "variance": 237.3615,
+        "min": 0.0,
+        "max": 79.0,
+        "range": 79.0,
+        "coefficient_of_variation": 2.9672,
+        "skewness": 4.7458,
+        "skewness_label": "strong_right_skew",
+        "lower_fence": -4.125,
+        "upper_fence": 6.875,
+        "outlier_count": 5
+      },
+      "values": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        7,
+        0,
+        2,
+        7,
+        0,
+        0,
+        11,
+        3,
+        2,
+        0,
+        1,
+        2,
+        79,
+        11,
+        0,
+        5
+      ]
+    },
+    "minutes_played": {
+      "summary": {
+        "count": 25,
+        "missing_count": 0,
+        "mean": 2634.4,
+        "median": 1380.0,
+        "mode": [
+          120.0,
+          160.0,
+          230.0,
+          240.0,
+          310.0,
+          620.0,
+          640.0,
+          780.0,
+          910.0,
+          1040.0,
+          1080.0,
+          1110.0,
+          1380.0,
+          2110.0,
+          2680.0,
+          2740.0,
+          2790.0,
+          3020.0,
+          3310.0,
+          3650.0,
+          5480.0,
+          6480.0,
+          6650.0,
+          7450.0,
+          10880.0
+        ],
+        "mode_count": 1,
+        "q1": 640.0,
+        "q3": 3310.0,
+        "p5": 174.0,
+        "p10": 234.0,
+        "p90": 6582.0,
+        "p95": 7290.0,
+        "iqr": 2670.0,
+        "std": 2774.928,
+        "variance": 7700225.6667,
+        "min": 120.0,
+        "max": 10880.0,
+        "range": 10760.0,
+        "coefficient_of_variation": 1.0533,
+        "skewness": 1.4965,
+        "skewness_label": "strong_right_skew",
+        "lower_fence": -3365.0,
+        "upper_fence": 7315.0,
+        "outlier_count": 2
+      },
+      "values": [
+        6480,
+        2790,
+        1080,
+        3310,
+        620,
+        5480,
+        240,
+        1380,
+        910,
+        160,
+        7450,
+        310,
+        2740,
+        6650,
+        230,
+        2110,
+        3650,
+        780,
+        1110,
+        120,
+        640,
+        1040,
+        10880,
+        2680,
+        3020
+      ]
+    },
+    "height_cm": {
+      "summary": {
+        "count": 26,
+        "missing_count": 0,
+        "mean": 182.5385,
+        "median": 183.5,
+        "mode": [
+          188.0
+        ],
+        "mode_count": 4,
+        "q1": 176.5,
+        "q3": 188.0,
+        "p5": 173.5,
+        "p10": 175.0,
+        "p90": 189.0,
+        "p95": 189.75,
+        "iqr": 11.5,
+        "std": 5.8119,
+        "variance": 33.7785,
+        "min": 173.0,
+        "max": 193.0,
+        "range": 20.0,
+        "coefficient_of_variation": 0.0318,
+        "skewness": -0.1638,
+        "skewness_label": "approximately_symmetric",
+        "lower_fence": 159.25,
+        "upper_fence": 205.25,
+        "outlier_count": 0
+      },
+      "values": [
+        193,
+        188,
+        189,
+        181,
+        188,
+        184,
+        175,
+        190,
+        185,
+        189,
+        183,
+        173,
+        182,
+        185,
+        176,
+        188,
+        180,
+        173,
+        178,
+        188,
+        182,
+        184,
+        175,
+        176,
+        185,
+        176
+      ]
+    },
+    "google_trends_score": {
+      "summary": {
+        "count": 25,
+        "missing_count": 0,
+        "mean": 47.4,
+        "median": 46.0,
+        "mode": [
+          22.0,
+          24.0,
+          26.0,
+          27.0,
+          28.0,
+          29.0,
+          30.0,
+          31.0,
+          33.0,
+          35.0,
+          36.0,
+          45.0,
+          46.0,
+          47.0,
+          48.0,
+          50.0,
+          52.0,
+          55.0,
+          58.0,
+          61.0,
+          67.0,
+          69.0,
+          74.0,
+          92.0,
+          100.0
+        ],
+        "mode_count": 1,
+        "q1": 30.0,
+        "q3": 58.0,
+        "p5": 24.4,
+        "p10": 26.4,
+        "p90": 72.0,
+        "p95": 88.4,
+        "iqr": 28.0,
+        "std": 20.9662,
+        "variance": 439.5833,
+        "min": 22.0,
+        "max": 100.0,
+        "range": 78.0,
+        "coefficient_of_variation": 0.4423,
+        "skewness": 0.9722,
+        "skewness_label": "moderate_right_skew",
+        "lower_fence": -12.0,
+        "upper_fence": 100.0,
+        "outlier_count": 0
+      },
+      "values": [
+        74,
+        46,
+        28,
+        30,
+        35,
+        45,
+        22,
+        48,
+        26,
+        24,
+        55,
+        29,
+        52,
+        61,
+        33,
+        58,
+        69,
+        50,
+        27,
+        31,
+        47,
+        100,
+        67,
+        36,
+        92
+      ]
+    }
+  },
+  "frequency": {
+    "position_group": [
+      {
+        "position_group": "Defender",
+        "players": 9,
+        "share_pct": 34.62,
+        "cumulative_share_pct": 34.62,
+        "rank": 1
+      },
+      {
+        "position_group": "Forward",
+        "players": 8,
+        "share_pct": 30.77,
+        "cumulative_share_pct": 65.38,
+        "rank": 2
+      },
+      {
+        "position_group": "Midfielder",
+        "players": 6,
+        "share_pct": 23.08,
+        "cumulative_share_pct": 88.46,
+        "rank": 3
+      },
+      {
+        "position_group": "Goalkeeper",
+        "players": 3,
+        "share_pct": 11.54,
+        "cumulative_share_pct": 100.0,
+        "rank": 4
+      }
+    ],
+    "position": [
+      {
+        "position": "Centre Back",
+        "players": 5,
+        "share_pct": 19.23,
+        "cumulative_share_pct": 19.23,
+        "rank": 1
+      },
+      {
+        "position": "Defensive Midfielder",
+        "players": 3,
+        "share_pct": 11.54,
+        "cumulative_share_pct": 30.77,
+        "rank": 2
+      },
+      {
+        "position": "Goalkeeper",
+        "players": 3,
+        "share_pct": 11.54,
+        "cumulative_share_pct": 42.31,
+        "rank": 3
+      },
+      {
+        "position": "Attacking Midfielder",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 50.0,
+        "rank": 4
+      },
+      {
+        "position": "Forward",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 57.69,
+        "rank": 5
+      },
+      {
+        "position": "Left Back",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 65.38,
+        "rank": 6
+      },
+      {
+        "position": "Left Winger",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 73.08,
+        "rank": 7
+      },
+      {
+        "position": "Right Back",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 80.77,
+        "rank": 8
+      },
+      {
+        "position": "Right Winger",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 88.46,
+        "rank": 9
+      },
+      {
+        "position": "Striker",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 96.15,
+        "rank": 10
+      },
+      {
+        "position": "Central Midfielder",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 100.0,
+        "rank": 11
+      }
+    ],
+    "club": [
+      {
+        "club": "Flamengo",
+        "players": 4,
+        "share_pct": 15.38,
+        "cumulative_share_pct": 15.38,
+        "rank": 1
+      },
+      {
+        "club": "Arsenal",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 23.08,
+        "rank": 2
+      },
+      {
+        "club": "Manchester United",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 30.77,
+        "rank": 3
+      },
+      {
+        "club": "Zenit",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 38.46,
+        "rank": 4
+      },
+      {
+        "club": "Al-Ahli",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 42.31,
+        "rank": 5
+      },
+      {
+        "club": "Al-Ittihad",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 46.15,
+        "rank": 6
+      },
+      {
+        "club": "Barcelona",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 50.0,
+        "rank": 7
+      },
+      {
+        "club": "Botafogo",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 53.85,
+        "rank": 8
+      },
+      {
+        "club": "Bournemouth",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 57.69,
+        "rank": 9
+      },
+      {
+        "club": "Brentford",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 61.54,
+        "rank": 10
+      },
+      {
+        "club": "Fenerbahce",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 65.38,
+        "rank": 11
+      },
+      {
+        "club": "Gremio",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 69.23,
+        "rank": 12
+      },
+      {
+        "club": "Juventus",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 73.08,
+        "rank": 13
+      },
+      {
+        "club": "Liverpool",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 76.92,
+        "rank": 14
+      },
+      {
+        "club": "Lyon",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 80.77,
+        "rank": 15
+      },
+      {
+        "club": "Newcastle",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 84.62,
+        "rank": 16
+      },
+      {
+        "club": "PSG",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 88.46,
+        "rank": 17
+      },
+      {
+        "club": "Real Madrid",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 92.31,
+        "rank": 18
+      },
+      {
+        "club": "Roma",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 96.15,
+        "rank": 19
+      },
+      {
+        "club": "Santos",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 100.0,
+        "rank": 20
+      }
+    ],
+    "league": [
+      {
+        "league": "Serie A",
+        "players": 9,
+        "share_pct": 34.62,
+        "cumulative_share_pct": 34.62,
+        "rank": 1
+      },
+      {
+        "league": "Premier League",
+        "players": 8,
+        "share_pct": 30.77,
+        "cumulative_share_pct": 65.38,
+        "rank": 2
+      },
+      {
+        "league": "LaLiga",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 73.08,
+        "rank": 3
+      },
+      {
+        "league": "Ligue 1",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 80.77,
+        "rank": 4
+      },
+      {
+        "league": "Russian Premier League",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 88.46,
+        "rank": 5
+      },
+      {
+        "league": "Saudi Pro League",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 96.15,
+        "rank": 6
+      },
+      {
+        "league": "Super Lig",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 100.0,
+        "rank": 7
+      }
+    ],
+    "country": [
+      {
+        "country": "England",
+        "players": 8,
+        "share_pct": 30.77,
+        "cumulative_share_pct": 30.77,
+        "rank": 1
+      },
+      {
+        "country": "Brazil",
+        "players": 7,
+        "share_pct": 26.92,
+        "cumulative_share_pct": 57.69,
+        "rank": 2
+      },
+      {
+        "country": "France",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 65.38,
+        "rank": 3
+      },
+      {
+        "country": "Italy",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 73.08,
+        "rank": 4
+      },
+      {
+        "country": "Russia",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 80.77,
+        "rank": 5
+      },
+      {
+        "country": "Saudi Arabia",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 88.46,
+        "rank": 6
+      },
+      {
+        "country": "Spain",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 96.15,
+        "rank": 7
+      },
+      {
+        "country": "Turkey",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 100.0,
+        "rank": 8
+      }
+    ],
+    "preferred_foot": [
+      {
+        "preferred_foot": "Right",
+        "players": 16,
+        "share_pct": 61.54,
+        "cumulative_share_pct": 61.54,
+        "rank": 1
+      },
+      {
+        "preferred_foot": "Left",
+        "players": 10,
+        "share_pct": 38.46,
+        "cumulative_share_pct": 100.0,
+        "rank": 2
+      }
+    ],
+    "age_band": [
+      {
+        "age_band": "25-28",
+        "players": 8,
+        "share_pct": 30.77,
+        "cumulative_share_pct": 30.77,
+        "rank": 1
+      },
+      {
+        "age_band": "29-32",
+        "players": 7,
+        "share_pct": 26.92,
+        "cumulative_share_pct": 57.69,
+        "rank": 2
+      },
+      {
+        "age_band": "33+",
+        "players": 6,
+        "share_pct": 23.08,
+        "cumulative_share_pct": 80.77,
+        "rank": 3
+      },
+      {
+        "age_band": "22-24",
+        "players": 3,
+        "share_pct": 11.54,
+        "cumulative_share_pct": 92.31,
+        "rank": 4
+      },
+      {
+        "age_band": "U21",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 100.0,
+        "rank": 5
+      }
+    ],
+    "experience_tier": [
+      {
+        "experience_tier": "Emerging",
+        "players": 8,
+        "share_pct": 30.77,
+        "cumulative_share_pct": 30.77,
+        "rank": 1
+      },
+      {
+        "experience_tier": "Established",
+        "players": 7,
+        "share_pct": 26.92,
+        "cumulative_share_pct": 57.69,
+        "rank": 2
+      },
+      {
+        "experience_tier": "Newcomer",
+        "players": 6,
+        "share_pct": 23.08,
+        "cumulative_share_pct": 80.77,
+        "rank": 3
+      },
+      {
+        "experience_tier": "Veteran",
+        "players": 4,
+        "share_pct": 15.38,
+        "cumulative_share_pct": 96.15,
+        "rank": 4
+      },
+      {
+        "experience_tier": "Icon",
+        "players": 1,
+        "share_pct": 3.85,
+        "cumulative_share_pct": 100.0,
+        "rank": 5
+      }
+    ]
+  },
+  "outliers": {
+    "age": [],
+    "market_value_eur": [
+      {
+        "player": "Vini Jr.",
+        "position_group": "Forward",
+        "club": "Real Madrid",
+        "country": "Spain",
+        "market_value_eur": 150000000
+      }
+    ],
+    "caps": [
+      {
+        "player": "Neymar",
+        "position_group": "Midfielder",
+        "club": "Santos",
+        "country": "Brazil",
+        "caps": 128
+      },
+      {
+        "player": "Marquinhos",
+        "position_group": "Defender",
+        "club": "PSG",
+        "country": "France",
+        "caps": 88
+      }
+    ],
+    "goals": [
+      {
+        "player": "Neymar",
+        "position_group": "Midfielder",
+        "club": "Santos",
+        "country": "Brazil",
+        "goals": 79
+      },
+      {
+        "player": "Lucas Paqueta",
+        "position_group": "Midfielder",
+        "club": "Flamengo",
+        "country": "Brazil",
+        "goals": 11
+      },
+      {
+        "player": "Raphinha",
+        "position_group": "Forward",
+        "club": "Barcelona",
+        "country": "Spain",
+        "goals": 11
+      },
+      {
+        "player": "Marquinhos",
+        "position_group": "Defender",
+        "club": "PSG",
+        "country": "France",
+        "goals": 7
+      },
+      {
+        "player": "Casemiro",
+        "position_group": "Midfielder",
+        "club": "Manchester United",
+        "country": "England",
+        "goals": 7
+      }
+    ],
+    "minutes_played": [
+      {
+        "player": "Neymar",
+        "position_group": "Midfielder",
+        "club": "Santos",
+        "country": "Brazil",
+        "minutes_played": 10880
+      },
+      {
+        "player": "Marquinhos",
+        "position_group": "Defender",
+        "club": "PSG",
+        "country": "France",
+        "minutes_played": 7450
+      }
+    ],
+    "height_cm": [],
+    "google_trends_score": []
+  },
+  "age": {
+    "count": 26,
+    "missing_count": 0,
+    "mean": 28.6538,
+    "median": 28.5,
+    "mode": [
+      32.0
+    ],
+    "mode_count": 4,
+    "q1": 25.0,
+    "q3": 32.0,
+    "p5": 19.75,
+    "p10": 23.0,
+    "p90": 34.0,
+    "p95": 34.75,
+    "iqr": 7.0,
+    "std": 4.8985,
+    "variance": 23.9954,
+    "min": 19.0,
+    "max": 38.0,
+    "range": 19.0,
+    "coefficient_of_variation": 0.171,
+    "skewness": -0.2533,
+    "skewness_label": "approximately_symmetric",
+    "lower_fence": 14.5,
+    "upper_fence": 42.5,
+    "outlier_count": 0
+  },
+  "age_values": [
+    33,
+    32,
+    38,
+    35,
+    29,
+    34,
+    32,
+    28,
+    27,
+    30,
+    32,
+    22,
+    28,
+    34,
+    25,
+    32,
+    28,
+    19,
+    24,
+    24,
+    25,
+    27,
+    34,
+    29,
+    19,
+    25
+  ],
+  "caps": {
+    "count": 26,
+    "missing_count": 0,
+    "mean": 30.9231,
+    "median": 17.0,
+    "mode": [
+      2.0,
+      3.0,
+      16.0
+    ],
+    "mode_count": 2,
+    "q1": 8.25,
+    "q3": 39.75,
+    "p5": 2.0,
+    "p10": 2.5,
+    "p90": 76.0,
+    "p95": 86.0,
+    "iqr": 31.5,
+    "std": 32.1931,
+    "variance": 1036.3938,
+    "min": 1.0,
+    "max": 128.0,
+    "range": 127.0,
+    "coefficient_of_variation": 1.0411,
+    "skewness": 1.4848,
+    "skewness_label": "strong_right_skew",
+    "lower_fence": -39.0,
+    "upper_fence": 87.0,
+    "outlier_count": 2
+  },
+  "cap_values": [
+    72,
+    31,
+    12,
+    40,
+    8,
+    65,
+    3,
+    16,
+    11,
+    2,
+    88,
+    4,
+    33,
+    80,
+    3,
+    29,
+    47,
+    13,
+    18,
+    2,
+    9,
+    16,
+    128,
+    34,
+    1,
+    39
+  ],
+  "market_value_eur": {
+    "count": 25,
+    "missing_count": 0,
+    "mean": 37972000.0,
+    "median": 25000000.0,
+    "mode": [
+      12000000.0,
+      25000000.0
+    ],
+    "mode_count": 3,
+    "q1": 12000000.0,
+    "q3": 60000000.0,
+    "p5": 3200000.0,
+    "p10": 6400000.0,
+    "p90": 78000000.0,
+    "p95": 84000000.0,
+    "iqr": 48000000.0,
+    "std": 34585443.9517,
+    "variance": 1196152933333333.2,
+    "min": 1800000.0,
+    "max": 150000000.0,
+    "range": 148200000.0,
+    "coefficient_of_variation": 0.9108,
+    "skewness": 1.5983,
+    "skewness_label": "strong_right_skew",
+    "lower_fence": -60000000.0,
+    "upper_fence": 132000000.0,
+    "outlier_count": 1
+  },
+  "market_value_values_eur_millions": [
+    25.0,
+    18.0,
+    2.5,
+    50.0,
+    1.8,
+    6.0,
+    75.0,
+    22.0,
+    7.0,
+    35.0,
+    25.0,
+    85.0,
+    12.0,
+    12.0,
+    14.0,
+    35.0,
+    60.0,
+    70.0,
+    30.0,
+    32.0,
+    65.0,
+    12.0,
+    80.0,
+    25.0,
+    150.0
+  ],
+  "trends": [
+    {
+      "player": "Alisson",
+      "index": 74
+    },
+    {
+      "player": "Ederson",
+      "index": 46
+    },
+    {
+      "player": "Weverton",
+      "index": 28
+    },
+    {
+      "player": "Alex Sandro",
+      "index": 30
+    },
+    {
+      "player": "Bremer",
+      "index": 35
+    },
+    {
+      "player": "Danilo",
+      "index": 45
+    },
+    {
+      "player": "Douglas Santos",
+      "index": 22
+    },
+    {
+      "player": "Gabriel Magalhaes",
+      "index": 48
+    },
+    {
+      "player": "Ibanez",
+      "index": 26
+    },
+    {
+      "player": "Leo Pereira",
+      "index": 24
+    },
+    {
+      "player": "Marquinhos",
+      "index": 55
+    },
+    {
+      "player": "Wesley",
+      "index": 29
+    },
+    {
+      "player": "Bruno Guimaraes",
+      "index": 52
+    },
+    {
+      "player": "Casemiro",
+      "index": 61
+    },
+    {
+      "player": "Fabinho",
+      "index": 33
+    },
+    {
+      "player": "Lucas Paqueta",
+      "index": 58
+    },
+    {
+      "player": "Endrick",
+      "index": 69
+    },
+    {
+      "player": "Gabriel Martinelli",
+      "index": 50
+    },
+    {
+      "player": "Igor Thiago",
+      "index": 27
+    },
+    {
+      "player": "Luiz Henrique",
+      "index": 31
+    },
+    {
+      "player": "Matheus Cunha",
+      "index": 47
+    },
+    {
+      "player": "Neymar",
+      "index": 100
+    },
+    {
+      "player": "Raphinha",
+      "index": 67
+    },
+    {
+      "player": "Rayan",
+      "index": 36
+    },
+    {
+      "player": "Vini Jr.",
+      "index": 92
+    }
+  ],
+  "club_country_distribution": [
+    {
+      "country": "England",
+      "players": 8,
+      "share_pct": 30.77,
+      "cumulative_share_pct": 30.77,
+      "rank": 1
+    },
+    {
+      "country": "Brazil",
+      "players": 7,
+      "share_pct": 26.92,
+      "cumulative_share_pct": 57.69,
+      "rank": 2
+    },
+    {
+      "country": "France",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 65.38,
+      "rank": 3
+    },
+    {
+      "country": "Italy",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 73.08,
+      "rank": 4
+    },
+    {
+      "country": "Russia",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 80.77,
+      "rank": 5
+    },
+    {
+      "country": "Saudi Arabia",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 88.46,
+      "rank": 6
+    },
+    {
+      "country": "Spain",
+      "players": 2,
+      "share_pct": 7.69,
+      "cumulative_share_pct": 96.15,
+      "rank": 7
+    },
+    {
+      "country": "Turkey",
+      "players": 1,
+      "share_pct": 3.85,
+      "cumulative_share_pct": 100.0,
+      "rank": 8
+    }
+  ],
+  "position_distribution": [
+    {
+      "position_group": "Defender",
+      "players": 9,
+      "share_pct": 34.62,
+      "cumulative_share_pct": 34.62,
+      "rank": 1
+    },
+    {
+      "position_group": "Forward",
+      "players": 8,
+      "share_pct": 30.77,
+      "cumulative_share_pct": 65.38,
+      "rank": 2
+    },
+    {
+      "position_group": "Midfielder",
+      "players": 6,
+      "share_pct": 23.08,
+      "cumulative_share_pct": 88.46,
+      "rank": 3
+    },
+    {
+      "position_group": "Goalkeeper",
+      "players": 3,
+      "share_pct": 11.54,
+      "cumulative_share_pct": 100.0,
+      "rank": 4
+    }
+  ],
+  "players": [
+    {
+      "player": "Alisson",
+      "position": "Goalkeeper",
+      "position_group": "Goalkeeper",
+      "age": 33,
+      "club": "Liverpool",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 25000000,
+      "caps": 72,
+      "goals": 0,
+      "minutes_played": 6480,
+      "height_cm": 193,
+      "preferred_foot": "Right",
+      "google_trends_score": 74
+    },
+    {
+      "player": "Ederson",
+      "position": "Goalkeeper",
+      "position_group": "Goalkeeper",
+      "age": 32,
+      "club": "Fenerbahce",
+      "league": "Super Lig",
+      "country": "Turkey",
+      "market_value_eur": 18000000,
+      "caps": 31,
+      "goals": 0,
+      "minutes_played": 2790,
+      "height_cm": 188,
+      "preferred_foot": "Left",
+      "google_trends_score": 46
+    },
+    {
+      "player": "Weverton",
+      "position": "Goalkeeper",
+      "position_group": "Goalkeeper",
+      "age": 38,
+      "club": "Gremio",
+      "league": "Serie A",
+      "country": "Brazil",
+      "market_value_eur": null,
+      "caps": 12,
+      "goals": 0,
+      "minutes_played": 1080,
+      "height_cm": 189,
+      "preferred_foot": "Right",
+      "google_trends_score": 28
+    },
+    {
+      "player": "Alex Sandro",
+      "position": "Left Back",
+      "position_group": "Defender",
+      "age": 35,
+      "club": "Flamengo",
+      "league": "Serie A",
+      "country": "Brazil",
+      "market_value_eur": 2500000,
+      "caps": 40,
+      "goals": 2,
+      "minutes_played": 3310,
+      "height_cm": 181,
+      "preferred_foot": "Left",
+      "google_trends_score": 30
+    },
+    {
+      "player": "Bremer",
+      "position": "Centre Back",
+      "position_group": "Defender",
+      "age": 29,
+      "club": "Juventus",
+      "league": "Serie A",
+      "country": "Italy",
+      "market_value_eur": 50000000,
+      "caps": 8,
+      "goals": 1,
+      "minutes_played": 620,
+      "height_cm": 188,
+      "preferred_foot": "Right",
+      "google_trends_score": 35
+    },
+    {
+      "player": "Danilo",
+      "position": "Right Back",
+      "position_group": "Defender",
+      "age": 34,
+      "club": "Flamengo",
+      "league": "Serie A",
+      "country": "Brazil",
+      "market_value_eur": 1800000,
+      "caps": 65,
+      "goals": 1,
+      "minutes_played": 5480,
+      "height_cm": 184,
+      "preferred_foot": "Right",
+      "google_trends_score": 45
+    },
+    {
+      "player": "Douglas Santos",
+      "position": "Left Back",
+      "position_group": "Defender",
+      "age": 32,
+      "club": "Zenit",
+      "league": "Russian Premier League",
+      "country": "Russia",
+      "market_value_eur": 6000000,
+      "caps": 3,
+      "goals": 0,
+      "minutes_played": 240,
+      "height_cm": 175,
+      "preferred_foot": "Left",
+      "google_trends_score": 22
+    },
+    {
+      "player": "Gabriel Magalhaes",
+      "position": "Centre Back",
+      "position_group": "Defender",
+      "age": 28,
+      "club": "Arsenal",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 75000000,
+      "caps": 16,
+      "goals": 1,
+      "minutes_played": 1380,
+      "height_cm": 190,
+      "preferred_foot": "Left",
+      "google_trends_score": 48
+    },
+    {
+      "player": "Ibanez",
+      "position": "Centre Back",
+      "position_group": "Defender",
+      "age": 27,
+      "club": "Al-Ahli",
+      "league": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "market_value_eur": 22000000,
+      "caps": 11,
+      "goals": 0,
+      "minutes_played": 910,
+      "height_cm": 185,
+      "preferred_foot": "Right",
+      "google_trends_score": 26
+    },
+    {
+      "player": "Leo Pereira",
+      "position": "Centre Back",
+      "position_group": "Defender",
+      "age": 30,
+      "club": "Flamengo",
+      "league": "Serie A",
+      "country": "Brazil",
+      "market_value_eur": 7000000,
+      "caps": 2,
+      "goals": 0,
+      "minutes_played": 160,
+      "height_cm": 189,
+      "preferred_foot": "Left",
+      "google_trends_score": 24
+    },
+    {
+      "player": "Marquinhos",
+      "position": "Centre Back",
+      "position_group": "Defender",
+      "age": 32,
+      "club": "PSG",
+      "league": "Ligue 1",
+      "country": "France",
+      "market_value_eur": 35000000,
+      "caps": 88,
+      "goals": 7,
+      "minutes_played": 7450,
+      "height_cm": 183,
+      "preferred_foot": "Right",
+      "google_trends_score": 55
+    },
+    {
+      "player": "Wesley",
+      "position": "Right Back",
+      "position_group": "Defender",
+      "age": 22,
+      "club": "Roma",
+      "league": "Serie A",
+      "country": "Italy",
+      "market_value_eur": 25000000,
+      "caps": 4,
+      "goals": 0,
+      "minutes_played": 310,
+      "height_cm": 173,
+      "preferred_foot": "Right",
+      "google_trends_score": 29
+    },
+    {
+      "player": "Bruno Guimaraes",
+      "position": "Central Midfielder",
+      "position_group": "Midfielder",
+      "age": 28,
+      "club": "Newcastle",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 85000000,
+      "caps": 33,
+      "goals": 2,
+      "minutes_played": 2740,
+      "height_cm": 182,
+      "preferred_foot": "Right",
+      "google_trends_score": 52
+    },
+    {
+      "player": "Casemiro",
+      "position": "Defensive Midfielder",
+      "position_group": "Midfielder",
+      "age": 34,
+      "club": "Manchester United",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 12000000,
+      "caps": 80,
+      "goals": 7,
+      "minutes_played": 6650,
+      "height_cm": 185,
+      "preferred_foot": "Right",
+      "google_trends_score": 61
+    },
+    {
+      "player": "Danilo Santos",
+      "position": "Defensive Midfielder",
+      "position_group": "Midfielder",
+      "age": 25,
+      "club": "Botafogo",
+      "league": "Serie A",
+      "country": "Brazil",
+      "market_value_eur": 12000000,
+      "caps": 3,
+      "goals": 0,
+      "minutes_played": 230,
+      "height_cm": 176,
+      "preferred_foot": "Right",
+      "google_trends_score": null
+    },
+    {
+      "player": "Fabinho",
+      "position": "Defensive Midfielder",
+      "position_group": "Midfielder",
+      "age": 32,
+      "club": "Al-Ittihad",
+      "league": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "market_value_eur": 14000000,
+      "caps": 29,
+      "goals": 0,
+      "minutes_played": 2110,
+      "height_cm": 188,
+      "preferred_foot": "Right",
+      "google_trends_score": 33
+    },
+    {
+      "player": "Lucas Paqueta",
+      "position": "Attacking Midfielder",
+      "position_group": "Midfielder",
+      "age": 28,
+      "club": "Flamengo",
+      "league": "Serie A",
+      "country": "Brazil",
+      "market_value_eur": 35000000,
+      "caps": 47,
+      "goals": 11,
+      "minutes_played": 3650,
+      "height_cm": 180,
+      "preferred_foot": "Left",
+      "google_trends_score": 58
+    },
+    {
+      "player": "Endrick",
+      "position": "Striker",
+      "position_group": "Forward",
+      "age": 19,
+      "club": "Lyon",
+      "league": "Ligue 1",
+      "country": "France",
+      "market_value_eur": 60000000,
+      "caps": 13,
+      "goals": 3,
+      "minutes_played": 780,
+      "height_cm": 173,
+      "preferred_foot": "Left",
+      "google_trends_score": 69
+    },
+    {
+      "player": "Gabriel Martinelli",
+      "position": "Left Winger",
+      "position_group": "Forward",
+      "age": 24,
+      "club": "Arsenal",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 70000000,
+      "caps": 18,
+      "goals": 2,
+      "minutes_played": 1110,
+      "height_cm": 178,
+      "preferred_foot": "Right",
+      "google_trends_score": 50
+    },
+    {
+      "player": "Igor Thiago",
+      "position": "Striker",
+      "position_group": "Forward",
+      "age": 24,
+      "club": "Brentford",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 30000000,
+      "caps": 2,
+      "goals": 0,
+      "minutes_played": 120,
+      "height_cm": 188,
+      "preferred_foot": "Right",
+      "google_trends_score": 27
+    },
+    {
+      "player": "Luiz Henrique",
+      "position": "Right Winger",
+      "position_group": "Forward",
+      "age": 25,
+      "club": "Zenit",
+      "league": "Russian Premier League",
+      "country": "Russia",
+      "market_value_eur": 32000000,
+      "caps": 9,
+      "goals": 1,
+      "minutes_played": 640,
+      "height_cm": 182,
+      "preferred_foot": "Left",
+      "google_trends_score": 31
+    },
+    {
+      "player": "Matheus Cunha",
+      "position": "Forward",
+      "position_group": "Forward",
+      "age": 27,
+      "club": "Manchester United",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 65000000,
+      "caps": 16,
+      "goals": 2,
+      "minutes_played": 1040,
+      "height_cm": 184,
+      "preferred_foot": "Right",
+      "google_trends_score": 47
+    },
+    {
+      "player": "Neymar",
+      "position": "Attacking Midfielder",
+      "position_group": "Midfielder",
+      "age": 34,
+      "club": "Santos",
+      "league": "Serie A",
+      "country": "Brazil",
+      "market_value_eur": 12000000,
+      "caps": 128,
+      "goals": 79,
+      "minutes_played": 10880,
+      "height_cm": 175,
+      "preferred_foot": "Right",
+      "google_trends_score": 100
+    },
+    {
+      "player": "Raphinha",
+      "position": "Right Winger",
+      "position_group": "Forward",
+      "age": 29,
+      "club": "Barcelona",
+      "league": "LaLiga",
+      "country": "Spain",
+      "market_value_eur": 80000000,
+      "caps": 34,
+      "goals": 11,
+      "minutes_played": 2680,
+      "height_cm": 176,
+      "preferred_foot": "Left",
+      "google_trends_score": 67
+    },
+    {
+      "player": "Rayan",
+      "position": "Forward",
+      "position_group": "Forward",
+      "age": 19,
+      "club": "Bournemouth",
+      "league": "Premier League",
+      "country": "England",
+      "market_value_eur": 25000000,
+      "caps": 1,
+      "goals": 0,
+      "minutes_played": null,
+      "height_cm": 185,
+      "preferred_foot": "Left",
+      "google_trends_score": 36
+    },
+    {
+      "player": "Vini Jr.",
+      "position": "Left Winger",
+      "position_group": "Forward",
+      "age": 25,
+      "club": "Real Madrid",
+      "league": "LaLiga",
+      "country": "Spain",
+      "market_value_eur": 150000000,
+      "caps": 39,
+      "goals": 5,
+      "minutes_played": 3020,
+      "height_cm": 176,
+      "preferred_foot": "Right",
+      "google_trends_score": 92
+    }
+  ]
+}

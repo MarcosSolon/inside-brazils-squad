@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "section": "historical_trends",
+    "analysis_type": "comparative_descriptive_statistics",
+    "row_count": 3,
+    "generated_at_utc": "2026-05-25T21:16:23.345073+00:00",
+    "sample_data_notice": "Roster identities use published squad lists; enrichment values are sample inputs until verified field-level sources are added."
+  },
+  "labels": [
+    "Brazil 2022 World Cup",
+    "Brazil 2023 Diniz Squad",
+    "Brazil Current Squad"
+  ],
+  "age_evolution": [
+    {
+      "squad_id": "bra_2022_wc",
+      "squad_label": "Brazil 2022 World Cup",
+      "era": "Tite era",
+      "value": 27.8846
+    },
+    {
+      "squad_id": "bra_2023_diniz",
+      "squad_label": "Brazil 2023 Diniz Squad",
+      "era": "Diniz transition",
+      "value": 24.9583
+    },
+    {
+      "squad_id": "bra_2026_ancelotti",
+      "squad_label": "Brazil Current Squad",
+      "era": "Ancelotti era",
+      "value": 28.6538
+    }
+  ],
+  "median_age_evolution": [
+    {
+      "squad_id": "bra_2022_wc",
+      "squad_label": "Brazil 2022 World Cup",
+      "era": "Tite era",
+      "value": 28.5
+    },
+    {
+      "squad_id": "bra_2023_diniz",
+      "squad_label": "Brazil 2023 Diniz Squad",
+      "era": "Diniz transition",
+      "value": 25.0
+    },
+    {
+      "squad_id": "bra_2026_ancelotti",
+      "squad_label": "Brazil Current Squad",
+      "era": "Ancelotti era",
+      "value": 28.5
+    }
+  ],
+  "league_concentration_evolution": [
+    {
+      "squad_id": "bra_2022_wc",
+      "squad_label": "Brazil 2022 World Cup",
+      "era": "Tite era",
+      "value": 65.38
+    },
+    {
+      "squad_id": "bra_2023_diniz",
+      "squad_label": "Brazil 2023 Diniz Squad",
+      "era": "Diniz transition",
+      "value": 66.67
+    },
+    {
+      "squad_id": "bra_2026_ancelotti",
+      "squad_label": "Brazil Current Squad",
+      "era": "Ancelotti era",
+      "value": 57.69
+    }
+  ],
+  "european_club_share_evolution": [
+    {
+      "squad_id": "bra_2022_wc",
+      "squad_label": "Brazil 2022 World Cup",
+      "era": "Tite era",
+      "value": 84.62
+    },
+    {
+      "squad_id": "bra_2023_diniz",
+      "squad_label": "Brazil 2023 Diniz Squad",
+      "era": "Diniz transition",
+      "value": 75.0
+    },
+    {
+      "squad_id": "bra_2026_ancelotti",
+      "squad_label": "Brazil Current Squad",
+      "era": "Ancelotti era",
+      "value": 65.38
+    }
+  ],
+  "experience_evolution": [
+    {
+      "squad_id": "bra_2022_wc",
+      "squad_label": "Brazil 2022 World Cup",
+      "era": "Tite era",
+      "value": 39.6923
+    },
+    {
+      "squad_id": "bra_2023_diniz",
+      "squad_label": "Brazil 2023 Diniz Squad",
+      "era": "Diniz transition",
+      "value": 16.7917
+    },
+    {
+      "squad_id": "bra_2026_ancelotti",
+      "squad_label": "Brazil Current Squad",
+      "era": "Ancelotti era",
+      "value": 30.9231
+    }
+  ],
+  "experience_polarization_evolution": [
+    {
+      "squad_id": "bra_2022_wc",
+      "squad_label": "Brazil 2022 World Cup",
+      "era": "Tite era",
+      "value": 0.9138
+    },
+    {
+      "squad_id": "bra_2023_diniz",
+      "squad_label": "Brazil 2023 Diniz Squad",
+      "era": "Diniz transition",
+      "value": 1.3347
+    },
+    {
+      "squad_id": "bra_2026_ancelotti",
+      "squad_label": "Brazil Current Squad",
+      "era": "Ancelotti era",
+      "value": 1.0411
+    }
+  ],
+  "market_value_evolution": [
+    {
+      "squad_id": "bra_2022_wc",
+      "squad_label": "Brazil 2022 World Cup",
+      "era": "Tite era",
+      "value": 1153000000.0
+    },
+    {
+      "squad_id": "bra_2023_diniz",
+      "squad_label": "Brazil 2023 Diniz Squad",
+      "era": "Diniz transition",
+      "value": 1088000000.0
+    },
+    {
+      "squad_id": "bra_2026_ancelotti",
+      "squad_label": "Brazil Current Squad",
+      "era": "Ancelotti era",
+      "value": 949300000.0
+    }
+  ],
+  "market_value_median_evolution": [
+    {
+      "squad_id": "bra_2022_wc",
+      "squad_label": "Brazil 2022 World Cup",
+      "era": "Tite era",
+      "value": 50000000.0
+    },
+    {
+      "squad_id": "bra_2023_diniz",
+      "squad_label": "Brazil 2023 Diniz Squad",
+      "era": "Diniz transition",
+      "value": 37500000.0
+    },
+    {
+      "squad_id": "bra_2026_ancelotti",
+      "squad_label": "Brazil Current Squad",
+      "era": "Ancelotti era",
+      "value": 25000000.0
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "section": "outlier_report",
+    "dataset": "data/processed/player_master.csv",
+    "row_count": 26,
+    "generated_at_utc": "2026-05-25T21:16:23.394051+00:00",
+    "analysis_type": "descriptive_statistics",
+    "sample_data_notice": "Current enrichment fields are realistic placeholders until verified sources are added.",
+    "method": "IQR fence",
+    "rule": "Values below Q1 - 1.5*IQR or above Q3 + 1.5*IQR are flagged.",
+    "total_outlier_records": 16
+  },
+  "metrics": {
+    "age": {
+      "summary": {
+        "lower_fence": 14.5,
+        "upper_fence": 42.5,
+        "outlier_count": 0
+      },
+      "records": []
+    },
+    "caps": {
+      "summary": {
+        "lower_fence": -39.0,
+        "upper_fence": 87.0,
+        "outlier_count": 2
+      },
+      "records": [
+        {
+          "player": "Neymar",
+          "position_group": "Midfielder",
+          "position": "Attacking Midfielder",
+          "club": "Santos",
+          "league": "Serie A",
+          "country": "Brazil",
+          "metric": "caps",
+          "value": 128,
+          "lower_fence": -39.0,
+          "upper_fence": 87.0,
+          "direction": "high"
+        },
+        {
+          "player": "Marquinhos",
+          "position_group": "Defender",
+          "position": "Centre Back",
+          "club": "PSG",
+          "league": "Ligue 1",
+          "country": "France",
+          "metric": "caps",
+          "value": 88,
+          "lower_fence": -39.0,
+          "upper_fence": 87.0,
+          "direction": "high"
+        }
+      ]
+    },
+    "goals": {
+      "summary": {
+        "lower_fence": -4.125,
+        "upper_fence": 6.875,
+        "outlier_count": 5
+      },
+      "records": [
+        {
+          "player": "Neymar",
+          "position_group": "Midfielder",
+          "position": "Attacking Midfielder",
+          "club": "Santos",
+          "league": "Serie A",
+          "country": "Brazil",
+          "metric": "goals",
+          "value": 79,
+          "lower_fence": -4.125,
+          "upper_fence": 6.875,
+          "direction": "high"
+        },
+        {
+          "player": "Lucas Paqueta",
+          "position_group": "Midfielder",
+          "position": "Attacking Midfielder",
+          "club": "Flamengo",
+          "league": "Serie A",
+          "country": "Brazil",
+          "metric": "goals",
+          "value": 11,
+          "lower_fence": -4.125,
+          "upper_fence": 6.875,
+          "direction": "high"
+        },
+        {
+          "player": "Raphinha",
+          "position_group": "Forward",
+          "position": "Right Winger",
+          "club": "Barcelona",
+          "league": "LaLiga",
+          "country": "Spain",
+          "metric": "goals",
+          "value": 11,
+          "lower_fence": -4.125,
+          "upper_fence": 6.875,
+          "direction": "high"
+        },
+        {
+          "player": "Marquinhos",
+          "position_group": "Defender",
+          "position": "Centre Back",
+          "club": "PSG",
+          "league": "Ligue 1",
+          "country": "France",
+          "metric": "goals",
+          "value": 7,
+          "lower_fence": -4.125,
+          "upper_fence": 6.875,
+          "direction": "high"
+        },
+        {
+          "player": "Casemiro",
+          "position_group": "Midfielder",
+          "position": "Defensive Midfielder",
+          "club": "Manchester United",
+          "league": "Premier League",
+          "country": "England",
+          "metric": "goals",
+          "value": 7,
+          "lower_fence": -4.125,
+          "upper_fence": 6.875,
+          "direction": "high"
+        }
+      ]
+    },
+    "minutes_played": {
+      "summary": {
+        "lower_fence": -3365.0,
+        "upper_fence": 7315.0,
+        "outlier_count": 2
+      },
+      "records": [
+        {
+          "player": "Neymar",
+          "position_group": "Midfielder",
+          "position": "Attacking Midfielder",
+          "club": "Santos",
+          "league": "Serie A",
+          "country": "Brazil",
+          "metric": "minutes_played",
+          "value": 10880.0,
+          "lower_fence": -3365.0,
+          "upper_fence": 7315.0,
+          "direction": "high"
+        },
+        {
+          "player": "Marquinhos",
+          "position_group": "Defender",
+          "position": "Centre Back",
+          "club": "PSG",
+          "league": "Ligue 1",
+          "country": "France",
+          "metric": "minutes_played",
+          "value": 7450.0,
+          "lower_fence": -3365.0,
+          "upper_fence": 7315.0,
+          "direction": "high"
+        }
+      ]
+    },
+    "height_cm": {
+      "summary": {
+        "lower_fence": 159.25,
+        "upper_fence": 205.25,
+        "outlier_count": 0
+      },
+      "records": []
+    },
+    "market_value_eur": {
+      "summary": {
+        "lower_fence": -60000000.0,
+        "upper_fence": 132000000.0,
+        "outlier_count": 1
+      },
+      "records": [
+        {
+          "player": "Vini Jr.",
+          "position_group": "Forward",
+          "position": "Left Winger",
+          "club": "Real Madrid",
+          "league": "LaLiga",
+          "country": "Spain",
+          "metric": "market_value_eur",
+          "value": 150000000.0,
+          "lower_fence": -60000000.0,
+          "upper_fence": 132000000.0,
+          "direction": "high"
+        }
+      ]
+    },
+    "google_trends_score": {
+      "summary": {
+        "lower_fence": -12.0,
+        "upper_fence": 100.0,
+        "outlier_count": 0
+      },
+      "records": []
+    },
+    "goals_per_cap": {
+      "summary": {
+        "lower_fence": -0.1823,
+        "upper_fence": 0.3038,
+        "outlier_count": 2
+      },
+      "records": [
+        {
+          "player": "Neymar",
+          "position_group": "Midfielder",
+          "position": "Attacking Midfielder",
+          "club": "Santos",
+          "league": "Serie A",
+          "country": "Brazil",
+          "metric": "goals_per_cap",
+          "value": 0.6171875,
+          "lower_fence": -0.1823,
+          "upper_fence": 0.3038,
+          "direction": "high"
+        },
+        {
+          "player": "Raphinha",
+          "position_group": "Forward",
+          "position": "Right Winger",
+          "club": "Barcelona",
+          "league": "LaLiga",
+          "country": "Spain",
+          "metric": "goals_per_cap",
+          "value": 0.3235294117647059,
+          "lower_fence": -0.1823,
+          "upper_fence": 0.3038,
+          "direction": "high"
+        }
+      ]
+    },
+    "minutes_per_cap": {
+      "summary": {
+        "lower_fence": 65.2051,
+        "upper_fence": 95.7692,
+        "outlier_count": 4
+      },
+      "records": [
+        {
+          "player": "Matheus Cunha",
+          "position_group": "Forward",
+          "position": "Forward",
+          "club": "Manchester United",
+          "league": "Premier League",
+          "country": "England",
+          "metric": "minutes_per_cap",
+          "value": 65.0,
+          "lower_fence": 65.2051,
+          "upper_fence": 95.7692,
+          "direction": "low"
+        },
+        {
+          "player": "Gabriel Martinelli",
+          "position_group": "Forward",
+          "position": "Left Winger",
+          "club": "Arsenal",
+          "league": "Premier League",
+          "country": "England",
+          "metric": "minutes_per_cap",
+          "value": 61.666666666666664,
+          "lower_fence": 65.2051,
+          "upper_fence": 95.7692,
+          "direction": "low"
+        },
+        {
+          "player": "Endrick",
+          "position_group": "Forward",
+          "position": "Striker",
+          "club": "Lyon",
+          "league": "Ligue 1",
+          "country": "France",
+          "metric": "minutes_per_cap",
+          "value": 60.0,
+          "lower_fence": 65.2051,
+          "upper_fence": 95.7692,
+          "direction": "low"
+        },
+        {
+          "player": "Igor Thiago",
+          "position_group": "Forward",
+          "position": "Striker",
+          "club": "Brentford",
+          "league": "Premier League",
+          "country": "England",
+          "metric": "minutes_per_cap",
+          "value": 60.0,
+          "lower_fence": 65.2051,
+          "upper_fence": 95.7692,
+          "direction": "low"
+        }
+      ]
+    }
+  },
+  "interpretation": {
+    "headline": "Outlier flags identify the players most likely to drive the story.",
+    "analytical_use": "Use these records for annotation and explanation, not automatic exclusion."
+  }
+}

@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data outputs
+data/raw/*
+data/processed/*
+data/external/*
+!data/raw/brazil_latest_callup.csv
+!data/raw/historical/
+!data/raw/historical/*.csv
+!data/raw/historical/README.md
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+!data/raw/README.md
+!data/raw/source_notes.md
+!data/processed/README.md
+!data/processed/player_master.csv
+!data/processed/squad_summary.json
+!data/processed/data_quality_report.json
+!data/processed/statistical_summary.json
+!data/processed/league_distribution.json
+!data/processed/age_distribution.json
+!data/processed/experience_analysis.json
+!data/processed/market_value_analysis.json
+!data/processed/outlier_report.json
+!data/processed/executive_insights.json
+!data/processed/comparative_player_master.csv
+!data/processed/comparative_summary.json
+!data/processed/historical_trends.json
+!data/processed/squad_transition_analysis.json
+!data/external/README.md
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+.pytest_cache/
+.ruff_cache/
+
+# Build and deployment
+dist/
+build/
+.vercel/

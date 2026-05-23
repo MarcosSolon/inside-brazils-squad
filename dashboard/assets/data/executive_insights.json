@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "analysis_layer": "descriptive_statistics",
+    "insight_count": 6,
+    "methodology": "Rules-based interpretations from descriptive statistics only."
+  },
+  "executive_summary": [
+    "The squad is not uniformly young; its median age sits closer to prime years.",
+    "Experience is uneven and pulled upward by senior outliers.",
+    "League representation is concentrated, with the Premier League and Brazil's Serie A forming the largest blocs.",
+    "Market value is right-skewed, so median and top-player concentration are more informative than the mean alone."
+  ],
+  "insights": [
+    {
+      "question": "Is the squad statistically young?",
+      "headline": "Partially. The squad has a young lower tail, but its center is closer to prime age.",
+      "evidence": [
+        "Median age is 28.5.",
+        "19.2% of players are under 25.",
+        "The interquartile range runs from 25.0 to 32.0."
+      ],
+      "interpretation": "Use the median and quartiles before using individual young players as evidence. A few young names can change the visual story without changing the squad center."
+    },
+    {
+      "question": "Is player experience evenly distributed?",
+      "headline": "Experience is not evenly distributed; the squad is highly uneven in caps.",
+      "evidence": [
+        "Mean caps are 30.9, while median caps are 17.0.",
+        "Coefficient of variation is 1.04.",
+        "IQR outlier count is 2."
+      ],
+      "interpretation": "The mean-median gap is the main storytelling signal: a few senior players pull the average upward while the typical player has far less international exposure."
+    },
+    {
+      "question": "Is there league concentration?",
+      "headline": "Yes. Premier League (England) is the largest single league source.",
+      "evidence": [
+        "Premier League (England) accounts for 30.8% of the squad.",
+        "The top two leagues account for 57.7%.",
+        "The squad spans 8 leagues."
+      ],
+      "interpretation": "The league story should focus on concentration and spread, not only the top league. The second tier of leagues determines whether the squad is globally balanced."
+    },
+    {
+      "question": "Which positions have the highest variability?",
+      "headline": "Defender shows the highest caps variability; Midfielder shows the highest market-value variability.",
+      "evidence": [
+        "Highest caps CV: 1.1856.",
+        "Highest market-value CV: 1.0304."
+      ],
+      "interpretation": "Position-level variability helps separate balanced role groups from groups shaped by one or two extreme players."
+    },
+    {
+      "question": "Is market value concentrated around a few players?",
+      "headline": "Yes. Market value is right-skewed and led by a small upper tail.",
+      "evidence": [
+        "Mean market value is EUR 38.0M; median is EUR 25.0M.",
+        "The top three players hold 33.2% of observed market value.",
+        "IQR outlier count is 1."
+      ],
+      "interpretation": "The mean is not the best standalone measure here. Median, upper quartile, and top-player share explain concentration more clearly."
+    },
+    {
+      "question": "Are there extreme outliers?",
+      "headline": "Yes. Outliers are concentrated in experience, goals, minutes, and market value.",
+      "evidence": [
+        "16 total metric-level outlier records were flagged.",
+        "IQR fences are used consistently across numeric metrics."
+      ],
+      "interpretation": "Outliers should be treated as explainable statistical exceptions, not removed by default."
+    }
+  ]
+}

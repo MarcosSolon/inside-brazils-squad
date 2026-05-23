@@ -1,0 +1,27 @@
+squad_id,squad_label,era,coach,reference_date,player,position,age,club,league,country,market_value_eur,caps,goals,minutes_played,height,preferred_foot,google_trends_score
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Alisson,Goalkeeper,30,Liverpool,Premier League,England,50000000,61,0,5490,193,Right,82
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Ederson,Goalkeeper,29,Manchester City,Premier League,England,45000000,19,0,1710,188,Left,57
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Weverton,Goalkeeper,34,Palmeiras,Serie A,Brazil,3000000,9,0,810,189,Right,35
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Danilo,Right Back,31,Juventus,Serie A,Italy,12000000,49,1,4260,184,Right,50
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Thiago Silva,Centre Back,38,Chelsea,Premier League,England,2500000,113,7,9800,183,Right,66
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Marquinhos,Centre Back,28,PSG,Ligue 1,France,70000000,76,5,6500,183,Right,61
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Alex Sandro,Left Back,31,Juventus,Serie A,Italy,7000000,40,2,3360,180,Left,42
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Eder Militao,Centre Back,24,Real Madrid,LaLiga,Spain,60000000,27,1,2100,186,Right,55
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Dani Alves,Right Back,39,Pumas,Liga MX,Mexico,1000000,126,8,10500,172,Right,73
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Alex Telles,Left Back,29,Sevilla,LaLiga,Spain,14000000,10,0,780,181,Left,38
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Bremer,Centre Back,25,Juventus,Serie A,Italy,40000000,3,0,210,188,Right,36
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Casemiro,Defensive Midfielder,30,Manchester United,Premier League,England,50000000,69,6,6000,185,Right,70
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Lucas Paqueta,Attacking Midfielder,25,West Ham,Premier League,England,45000000,39,8,3100,180,Left,59
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Fred,Central Midfielder,29,Manchester United,Premier League,England,20000000,32,0,2100,169,Left,43
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Fabinho,Defensive Midfielder,29,Liverpool,Premier League,England,55000000,29,0,2200,188,Right,48
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Bruno Guimaraes,Central Midfielder,25,Newcastle,Premier League,England,60000000,10,1,760,182,Right,52
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Everton Ribeiro,Attacking Midfielder,33,Flamengo,Serie A,Brazil,3500000,22,3,1450,174,Left,34
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Richarlison,Forward,25,Tottenham,Premier League,England,50000000,42,20,3100,184,Right,65
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Neymar,Forward,30,PSG,Ligue 1,France,75000000,124,77,10500,175,Right,100
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Raphinha,Right Winger,25,Barcelona,LaLiga,Spain,60000000,16,5,1100,176,Left,62
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Gabriel Jesus,Striker,25,Arsenal,Premier League,England,75000000,59,19,3900,175,Right,61
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Antony,Right Winger,22,Manchester United,Premier League,England,75000000,15,2,900,172,Left,58
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Vini Jr.,Left Winger,22,Real Madrid,LaLiga,Spain,120000000,20,2,1450,176,Right,86
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Rodrygo,Forward,21,Real Madrid,LaLiga,Spain,80000000,12,1,820,174,Right,66
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Pedro,Striker,25,Flamengo,Serie A,Brazil,20000000,4,1,220,185,Right,42
+bra_2022_wc,Brazil 2022 World Cup,Tite era,Tite,2022-11-20,Gabriel Martinelli,Left Winger,21,Arsenal,Premier League,England,60000000,6,0,340,178,Right,48

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Dark editorial football intelligence layer</title>
+  <desc id="desc">A subtle tactical grid, scouting lines, and atmospheric football lighting for the dashboard hero background.</desc>
+  <defs>
+    <radialGradient id="light" cx="68%" cy="34%" r="52%">
+      <stop offset="0%" stop-color="#f4f2e9" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#7ab8d6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070807" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="field" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1d211f"/>
+      <stop offset="58%" stop-color="#0c0f0e"/>
+      <stop offset="100%" stop-color="#050605"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence baseFrequency="0.72" numOctaves="3" seed="17" type="fractalNoise"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.08"/>
+      </feComponentTransfer>
+    </filter>
+    <mask id="fade">
+      <rect width="1800" height="1100" fill="url(#fadeGradient)"/>
+    </mask>
+    <linearGradient id="fadeGradient" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="white" stop-opacity="0.05"/>
+      <stop offset="34%" stop-color="white" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="white"/>
+    </linearGradient>
+  </defs>
+  <rect width="1800" height="1100" fill="#070807"/>
+  <rect width="1800" height="1100" fill="url(#field)"/>
+  <rect width="1800" height="1100" fill="url(#light)"/>
+  <g opacity="0.34" stroke="#f4f2e9" stroke-width="2" fill="none" mask="url(#fade)">
+    <path d="M720 240 L1760 70"/>
+    <path d="M738 312 L1800 188"/>
+    <path d="M760 388 L1800 328"/>
+    <path d="M790 466 L1800 490"/>
+    <path d="M828 546 L1800 684"/>
+    <path d="M884 630 L1800 910"/>
+    <path d="M682 232 L576 1010"/>
+    <path d="M846 205 L1034 1042"/>
+    <path d="M1018 178 L1496 1030"/>
+    <path d="M1214 146 L1800 942"/>
+  </g>
+  <g opacity="0.18" stroke="#3ecf8e" stroke-width="2" fill="none" mask="url(#fade)">
+    <path d="M1040 380c138 20 276 8 414-36"/>
+    <path d="M990 470c164 12 330-6 498-54"/>
+    <path d="M936 566c194 14 390-10 586-72"/>
+    <path d="M1060 224c82 186 192 338 330 456"/>
+    <path d="M1228 198c60 216 162 392 306 528"/>
+  </g>
+  <g opacity="0.16" stroke="#d8b66a" stroke-width="3" fill="none">
+    <path d="M960 712c-88 25-154 76-198 154"/>
+    <path d="M1064 716c-108 54-184 122-230 204"/>
+    <path d="M1168 744c-122 72-210 154-264 246"/>
+    <circle cx="1318" cy="552" r="238" opacity="0.22"/>
+    <circle cx="1318" cy="552" r="130" opacity="0.12"/>
+  </g>
+  <rect width="1800" height="1100" filter="url(#grain)"/>
+</svg>

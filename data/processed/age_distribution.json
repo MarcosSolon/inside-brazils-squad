@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "section": "age_distribution",
+    "dataset": "data/processed/player_master.csv",
+    "row_count": 26,
+    "generated_at_utc": "2026-05-25T21:16:23.348751+00:00",
+    "analysis_type": "descriptive_statistics",
+    "sample_data_notice": "Current enrichment fields are realistic placeholders until verified sources are added."
+  },
+  "summary": {
+    "count": 26,
+    "missing_count": 0,
+    "mean": 28.6538,
+    "median": 28.5,
+    "mode": [
+      32.0
+    ],
+    "mode_count": 4,
+    "q1": 25.0,
+    "q3": 32.0,
+    "p5": 19.75,
+    "p10": 23.0,
+    "p90": 34.0,
+    "p95": 34.75,
+    "iqr": 7.0,
+    "std": 4.8985,
+    "variance": 23.9954,
+    "min": 19.0,
+    "max": 38.0,
+    "range": 19.0,
+    "coefficient_of_variation": 0.171,
+    "skewness": -0.2533,
+    "skewness_label": "approximately_symmetric",
+    "lower_fence": 14.5,
+    "upper_fence": 42.5,
+    "outlier_count": 0
+  },
+  "display": {
+    "mean": "28.7 years",
+    "median": "28.5 years",
+    "q1": "25.0 years",
+    "q3": "32.0 years",
+    "p10": "23.0 years",
+    "p90": "34.0 years",
+    "std": "4.9 years",
+    "range": "19.0 years",
+    "iqr": "7.0 years",
+    "coefficient_of_variation": "0.17",
+    "min": "19.0 years",
+    "max": "38.0 years",
+    "mode": "32.0 years"
+  },
+  "histogram_bins": [
+    {
+      "bin_start": 18.0,
+      "bin_end": 21.0,
+      "count": 2
+    },
+    {
+      "bin_start": 21.0,
+      "bin_end": 24.0,
+      "count": 1
+    },
+    {
+      "bin_start": 24.0,
+      "bin_end": 27.0,
+      "count": 5
+    },
+    {
+      "bin_start": 27.0,
+      "bin_end": 30.0,
+      "count": 7
+    },
+    {
+      "bin_start": 30.0,
+      "bin_end": 33.0,
+      "count": 5
+    },
+    {
+      "bin_start": 33.0,
+      "bin_end": 36.0,
+      "count": 5
+    },
+    {
+      "bin_start": 36.0,
+      "bin_end": 39.0,
+      "count": 1
+    }
+  ],
+  "age_structure": {
+    "under_21_count": 2,
+    "under_25_count": 5,
+    "under_25_share_pct": 19.23,
+    "age_band_distribution": [
+      {
+        "age_band": "25-28",
+        "players": 8,
+        "share_pct": 30.77,
+        "cumulative_share_pct": 30.77,
+        "rank": 1
+      },
+      {
+        "age_band": "29-32",
+        "players": 7,
+        "share_pct": 26.92,
+        "cumulative_share_pct": 57.69,
+        "rank": 2
+      },
+      {
+        "age_band": "33+",
+        "players": 6,
+        "share_pct": 23.08,
+        "cumulative_share_pct": 80.77,
+        "rank": 3
+      },
+      {
+        "age_band": "22-24",
+        "players": 3,
+        "share_pct": 11.54,
+        "cumulative_share_pct": 92.31,
+        "rank": 4
+      },
+      {
+        "age_band": "U21",
+        "players": 2,
+        "share_pct": 7.69,
+        "cumulative_share_pct": 100.0,
+        "rank": 5
+      }
+    ]
+  },
+  "outliers": [],
+  "interpretation": {
+    "headline": "The squad has youth in the lower tail but is centered around prime age.",
+    "answer": "The median age and IQR suggest a mixed age profile rather than a uniformly young squad."
+  }
+}
